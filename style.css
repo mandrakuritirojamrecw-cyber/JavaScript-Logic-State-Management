@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* Center */
+main {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Card */
+section {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Buttons */
+button {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #3b82f6;
+  color: white;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+/* Filter buttons */
+section > div button {
+  margin-right: 5px;
+  background: #334155;
+}
+
+section > div button:hover {
+  background: #475569;
+}
+
+/* List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Task item */
+li {
+  background: #0b1220;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li span {
+  cursor: pointer;
+  flex: 1;
+}
+
+/* Delete button */
+li button {
+  background: red;
+  padding: 5px 10px;
+  font-size: 12px;
+}
